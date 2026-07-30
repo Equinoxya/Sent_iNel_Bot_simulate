@@ -66,7 +66,7 @@ Il est fortement recommandé d'utiliser un environnement virtuel isolé :
 - **Sous Windows :**
   ```powershell
   python -m venv venv
-  . env\Scripts ctivate
+  .venv\Scripts\Activate.ps1
   ```
 - **Sous macOS / Linux :**
   ```bash
@@ -75,7 +75,7 @@ Il est fortement recommandé d'utiliser un environnement virtuel isolé :
   ```
 
 ### Étape 3 : Installer les dépendances Python
-
+/!\ VERIFIEZ QUE VOUS ÊTES BIEN DANS L'ENVIRONNEMENT (.venv) DANS LA CONSOLE
 Exécute la commande suivante pour installer les paquets requis :
 
 ```bash
